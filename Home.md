@@ -24,7 +24,7 @@ Clara needs a simple digital tool that allows her to:
 - Store notes and ratings  
 - Monitor progress toward her yearly reading goal  
 
-The system must be easy to use, beginner‑friendly, and run as a console application.
+The system must be easy to use.
 
 ---
 
