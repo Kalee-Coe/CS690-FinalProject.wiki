@@ -72,17 +72,3 @@ Clara wants to revisit her thoughts on books she has completed.
 **Linked Requirements:**  
 - Functional: [FR‑5 View Notes](link coming soon) 
 - Non‑Functional: [NFR‑5 Organized Display Format](link coming soon)
-
----
-
-## Issue List Structure (For Reference Only)
-You will create GitHub Issues for:
-
-- Functional Requirements (FR‑#)  
-- Non‑Functional Requirements (NFR‑#)  
-- Each issue must include:
-  - Priority label (High, Medium, Low)
-  - Description
-  - Acceptance criteria
-
-This wiki page links directly to those issues once created.
