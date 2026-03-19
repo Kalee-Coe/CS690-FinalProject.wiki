@@ -1,1 +1,1 @@
-[[text](url)](https://excalidraw.com/#json=cSFmRxEirm2df_Lrqz-qs,1YvX6hT_O0ItQ3GnOhVSEA)
+<img width="1586" height="676" alt="Prototype" src="https://github.com/user-attachments/assets/af2016aa-2f64-459d-9aae-63dac790da37" />
