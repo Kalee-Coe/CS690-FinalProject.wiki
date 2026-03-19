@@ -81,14 +81,14 @@ Clara wants to revisit her thoughts on books she has completed.
 
 ### Prioritization
 
-**High Priority: ([FR‑1](https://github.com/Kalee-Coe/CS690-MainProject/issues/1)), ([FR‑2](https://github.com/Kalee-Coe/CS690-MainProject/issues/2)), ([FR‑3](https://github.com/Kalee-Coe/CS690-MainProject/issues/3)), ([FR‑4 Add Book to Library](https://github.com/Kalee-Coe/CS690-MainProject/issues/4))**
+**High Priority: [FR‑1](https://github.com/Kalee-Coe/CS690-MainProject/issues/1), [FR‑2](https://github.com/Kalee-Coe/CS690-MainProject/issues/2), [FR‑3](https://github.com/Kalee-Coe/CS690-MainProject/issues/3), [FR‑4 Add Book to Library](https://github.com/Kalee-Coe/CS690-MainProject/issues/4)**
 
 These requirements must be completed first because they establish Clara’s core reading collections. Without the ability to add books to her Library or To‑Read list, and prevent duplicates, the system cannot function meaningfully. These features form the foundation for all other operations, since every later requirement depends on having a reliable, searchable collection of books.
 
-**Medium Priority: FR‑5, FR‑6, FR‑7, FR‑8, NFR‑2**
+**Medium Priority: [FR‑5](https://github.com/Kalee-Coe/CS690-MainProject/issues/5), [FR‑6](https://github.com/Kalee-Coe/CS690-MainProject/issues/6), [FR‑7](https://github.com/Kalee-Coe/CS690-MainProject/issues/7), [FR‑8](https://github.com/Kalee-Coe/CS690-MainProject/issues/8), [NFR-1](https://github.com/Kalee-Coe/CS690-MainProject/issues/11)**
 
 These requirements build on the established collections and enhance Clara’s ability to interact with her reading data. Marking books as finished, adding notes and ratings, and viewing reading progress all depend on the high‑priority features being in place. The non‑functional requirement (Simple and Clear Menu Navigation) also fits here because it improves usability but does not block core functionality. Together, these features allow Clara to meaningfully review and understand her reading habits.
 
-**Low Priority: FR‑9, FR‑10**
+**Low Priority: [FR‑9](https://github.com/Kalee-Coe/CS690-MainProject/issues/9), [FR‑510](https://github.com/Kalee-Coe/CS690-MainProject/issues/10)**
 
 These requirements provide additional refinement and convenience. Viewing notes for finished books and selecting a specific book to review are valuable features, but they rely entirely on earlier functionality. They enhance the user experience but are not essential for the system’s initial operation. Because they focus on deeper interaction rather than foundational behavior, they are assigned lower priority.
