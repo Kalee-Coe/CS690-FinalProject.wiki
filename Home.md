@@ -16,15 +16,8 @@ This project aims to build a C# console application that solves these problems.
 ---
 
 ## Business Requirement
-Clara needs a simple digital tool that allows her to:
 
-- Track books she owns  
-- Track books she wants to read  
-- Track books she has finished  
-- Store notes and ratings  
-- Monitor progress toward her yearly reading goal  
-
-The system must be easy to use.
+Clara needs a simple, easy‑to‑use digital tool that centralizes her reading life by allowing her to track owned books, books she wants to read, books she has finished, her notes, ratings, and her progress toward her yearly reading goal.
 
 ---
 
@@ -34,8 +27,9 @@ The system must be easy to use.
 Clara wants to add books she owns to her personal library and avoid duplicates.
 
 **Linked Requirements:**  
-- Functional: [FR‑1 Add Book to Library] (link coming soon)  
-- Non‑Functional: [NFR‑1 Prevent Duplicate Entries] (link coming soon)
+- Functional: [FR‑1 Add Book to Library] (link coming soon)
+- Functional: [FR‑2 Prevent Duplicate Library Entries] (link coming soon)
+- Non‑Functional: [NFR‑1 Data Accuracy & Consistency] (link coming soon)
 
 ---
 
@@ -43,7 +37,8 @@ Clara wants to add books she owns to her personal library and avoid duplicates.
 Clara wants to save recommendations so she doesn’t lose track of them.
 
 **Linked Requirements:**  
-- Functional: [FR‑2 Add Book to To‑Read List] (link coming soon) 
+- Functional: [FR‑3 Add Book to To‑Read List] (link coming soon) 
+- Functional: [FR‑4 Prevent Duplicate To‑Read Entries] (link coming soon)
 - Non‑Functional: [NFR‑2 Simple and Clear Menu Navigation](link coming soon)
 
 ---
@@ -52,8 +47,9 @@ Clara wants to save recommendations so she doesn’t lose track of them.
 Clara wants to mark books as completed, add notes, and store a rating.
 
 **Linked Requirements:**  
-- Functional: [FR‑3 Mark Book as Finished](link coming soon)  
-- Non‑Functional: [NFR‑3 Store Optional Notes](link coming soon)
+- Functional: [FR‑5 Mark Book as Finished](link coming soon)  
+- Functional: [FR‑6 Add Notes and Rating] (link coming soon)
+- Non‑Functional: [NFR‑3 Support Optional User Input] (link coming soon)
 
 ---
 
@@ -61,14 +57,16 @@ Clara wants to mark books as completed, add notes, and store a rating.
 Clara wants to see how many books she has finished and whether she is on pace for her yearly goal.
 
 **Linked Requirements:**  
-- Functional: [FR‑4 View Reading Progress](link coming soon) 
-- Non‑Functional: [NFR‑4 Fast Calculation Response](link coming soon)
+- Functional: [FR‑7 Calculate Reading Progress] (link coming soon)
+- Functional: [FR‑8 Display Progress Summary] (link coming soon)
+- Non‑Functional: [NFR‑4 Fast Calculation Response] (link coming soon)
 
 ---
 
 ### Use Case 5: View Notes for Finished Books
 Clara wants to revisit her thoughts on books she has completed.
 
-**Linked Requirements:**  
-- Functional: [FR‑5 View Notes](link coming soon) 
-- Non‑Functional: [NFR‑5 Organized Display Format](link coming soon)
+**Linked Requirements:**   
+- Functional: [FR‑9 View Notes for Finished Books] (link coming soon)
+- Functional: [FR‑10 Display Notes in Organized Format] (link coming soon)
+- Non‑Functional: [NFR‑5 Organized Display Format] (link coming soon)
