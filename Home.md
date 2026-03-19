@@ -70,3 +70,15 @@ Clara wants to revisit her thoughts on books she has completed.
 
 ### Non-Functional Requirements
 - Non‑Functional: ([NFR‑2 Simple and Clear Menu Navigation](https://github.com/Kalee-Coe/CS690-MainProject/issues/10))
+
+---
+
+### Constraints
+- The UI will be console-based.
+- You have to use dotnet latest version (10 currently)
+
+---
+
+### Prioritization
+-
+-
