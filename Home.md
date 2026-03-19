@@ -11,7 +11,7 @@ Clara is an avid reader who spends her day thinking about books—what she has r
 - She struggles to remember key points from books she finished weeks ago.
 - She wants a single tool to organize her reading life.
 
-This project aims to build a C# console application that solves these problems.
+This project aims to build a C# console application that solves these problems. Click [Here](https://github.com/Kalee-Coe/CS690-FinalProject/wiki/Scenario:-A-Day-in-the-Life-of-Clara) for the full view of the scenario. 
 
 ---
 
