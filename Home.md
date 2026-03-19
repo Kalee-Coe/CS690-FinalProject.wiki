@@ -28,8 +28,7 @@ Clara wants to add books she owns to her personal library and avoid duplicates.
 
 **Linked Requirements:**  
 - Functional: ([FR‑1 Add Book to Library](https://github.com/Kalee-Coe/CS690-MainProject/issues/1))
-- Functional: [FR‑2 Prevent Duplicate Library Entries] (link coming soon)
-- Non‑Functional: [NFR‑1 Data Accuracy & Consistency] (link coming soon)
+- Functional: ([FR‑2 Prevent Duplicate Library Entries](https://github.com/Kalee-Coe/CS690-MainProject/issues/2))
 
 ---
 
@@ -37,9 +36,8 @@ Clara wants to add books she owns to her personal library and avoid duplicates.
 Clara wants to save recommendations so she doesn’t lose track of them.
 
 **Linked Requirements:**  
-- Functional: [FR‑3 Add Book to To‑Read List] (link coming soon) 
-- Functional: [FR‑4 Prevent Duplicate To‑Read Entries] (link coming soon)
-- Non‑Functional: [NFR‑2 Simple and Clear Menu Navigation](link coming soon)
+- Functional: ([FR‑3 Add Book to To‑Read List](https://github.com/Kalee-Coe/CS690-MainProject/issues/3))
+- Functional: ([FR‑4 Prevent Duplicate To‑Read Entries](https://github.com/Kalee-Coe/CS690-MainProject/issues/4))
 
 ---
 
@@ -47,9 +45,8 @@ Clara wants to save recommendations so she doesn’t lose track of them.
 Clara wants to mark books as completed, add notes, and store a rating.
 
 **Linked Requirements:**  
-- Functional: [FR‑5 Mark Book as Finished](link coming soon)  
-- Functional: [FR‑6 Add Notes and Rating] (link coming soon)
-- Non‑Functional: [NFR‑3 Support Optional User Input] (link coming soon)
+- Functional: ([FR‑5 Mark Book as Finished](https://github.com/Kalee-Coe/CS690-MainProject/issues/5))  
+- Functional: ([FR‑6 Add Notes and Rating](https://github.com/Kalee-Coe/CS690-MainProject/issues/6))
 
 ---
 
@@ -57,9 +54,8 @@ Clara wants to mark books as completed, add notes, and store a rating.
 Clara wants to see how many books she has finished and whether she is on pace for her yearly goal.
 
 **Linked Requirements:**  
-- Functional: [FR‑7 Calculate Reading Progress] (link coming soon)
-- Functional: [FR‑8 Display Progress Summary] (link coming soon)
-- Non‑Functional: [NFR‑4 Fast Calculation Response] (link coming soon)
+- Functional: ([FR‑7 Calculate Reading Progress](https://github.com/Kalee-Coe/CS690-MainProject/issues/7))
+- Functional: ([FR‑8 Display Progress Summary](https://github.com/Kalee-Coe/CS690-MainProject/issues/8))
 
 ---
 
@@ -67,6 +63,10 @@ Clara wants to see how many books she has finished and whether she is on pace fo
 Clara wants to revisit her thoughts on books she has completed.
 
 **Linked Requirements:**   
-- Functional: [FR‑9 View Notes for Finished Books] (link coming soon)
-- Functional: [FR‑10 Display Notes in Organized Format] (link coming soon)
-- Non‑Functional: [NFR‑5 Organized Display Format] (link coming soon)
+- Functional: ([FR‑9 View Notes for Finished Books](https://github.com/Kalee-Coe/CS690-MainProject/issues/9))
+- Functional: ([FR‑10 Display Notes in Organized Format](https://github.com/Kalee-Coe/CS690-MainProject/issues/10))
+
+---
+
+### Non-Functional Requirements
+- Non‑Functional: ([NFR‑2 Simple and Clear Menu Navigation](https://github.com/Kalee-Coe/CS690-MainProject/issues/10))
