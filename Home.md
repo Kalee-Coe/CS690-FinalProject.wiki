@@ -64,7 +64,7 @@ Clara wants to revisit her thoughts on books she has completed.
 
 **Linked Requirements:**   
 - Functional: ([FR‑9 View Notes for Finished Books](https://github.com/Kalee-Coe/CS690-MainProject/issues/9))
-- Functional: ([FR‑10 Display Notes in Organized Format](https://github.com/Kalee-Coe/CS690-MainProject/issues/10))
+- Functional: ([FR‑10 Select a Finished Book to View Notes](https://github.com/Kalee-Coe/CS690-MainProject/issues/10))
 
 ---
 
