@@ -92,3 +92,9 @@ These requirements build on the established collections and enhance Clara’s ab
 **Low Priority: [FR‑9](https://github.com/Kalee-Coe/CS690-MainProject/issues/9), [FR-10](https://github.com/Kalee-Coe/CS690-MainProject/issues/10)**
 
 These requirements provide additional refinement and convenience. Viewing notes for finished books and selecting a specific book to review are valuable features, but they rely entirely on earlier functionality. They enhance the user experience but are not essential for the system’s initial operation. Because they focus on deeper interaction rather than foundational behavior, they are assigned lower priority.
+
+---
+
+### Prototype
+
+Click [Here](https://github.com/Kalee-Coe/CS690-FinalProject/wiki/Prototype) to view the prototype made using  [Excalidraw](https://excalidraw.com/)
