@@ -27,7 +27,7 @@ Clara needs a simple, easy‑to‑use digital tool that centralizes her reading 
 Clara wants to add books she owns to her personal library and avoid duplicates.
 
 **Linked Requirements:**  
-- Functional: [FR‑1 Add Book to Library] (link coming soon)
+- Functional: ([FR‑1 Add Book to Library](https://github.com/Kalee-Coe/CS690-MainProject/issues/1))
 - Functional: [FR‑2 Prevent Duplicate Library Entries] (link coming soon)
 - Non‑Functional: [NFR‑1 Data Accuracy & Consistency] (link coming soon)
 
