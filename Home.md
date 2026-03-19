@@ -81,7 +81,7 @@ Clara wants to revisit her thoughts on books she has completed.
 
 ### Prioritization
 
-**High Priority: FR‑1, FR‑2, FR‑3, FR‑4**
+**High Priority: ([FR‑1](https://github.com/Kalee-Coe/CS690-MainProject/issues/1)), ([FR‑2](https://github.com/Kalee-Coe/CS690-MainProject/issues/2)), ([FR‑3](https://github.com/Kalee-Coe/CS690-MainProject/issues/3)), ([FR‑4 Add Book to Library](https://github.com/Kalee-Coe/CS690-MainProject/issues/4))**
 
 These requirements must be completed first because they establish Clara’s core reading collections. Without the ability to add books to her Library or To‑Read list, and prevent duplicates, the system cannot function meaningfully. These features form the foundation for all other operations, since every later requirement depends on having a reliable, searchable collection of books.
 
