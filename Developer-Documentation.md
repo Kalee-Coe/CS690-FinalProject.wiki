@@ -14,7 +14,8 @@
 ***
 ### Running
 * Navigate to the project directory
-    - `cd ClaraReadingProject` CD into solution
+    - `cd ClaraReadingProject` 
+* CD into solution
     - `cd ReadingCompanion`
     - dotnet run
 ***
