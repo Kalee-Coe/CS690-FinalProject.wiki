@@ -19,3 +19,12 @@
     - `cd ReadingCompanion`
     - dotnet run
 ***
+
+### Development 
+This repository is protected so you can not directly commit to the main branch. Please follow the steps to contribute to the project.
+* Create a branch
+* Complete changes
+* Test locally and make sure changes pass
+* Commit/push your branch
+* Create a pull request
+***
