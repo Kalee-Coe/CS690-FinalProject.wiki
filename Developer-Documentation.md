@@ -28,3 +28,9 @@ This repository is protected so you can not directly commit to the main branch. 
 * Commit/push your branch
 * Create a pull request
 ***
+
+### Making a release
+* Inside the solution directory 
+    - dotnet publish
+    - zip -r ClaraReadingProject.zip* to create zip file to execute
+* Create new release in GitHub with the appropriate version number and notes. 
