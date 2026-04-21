@@ -1,6 +1,6 @@
 ### Clone the repository in your local
 * Run the following command to clone it in your local 
-     - `git clone https://github.com/Kalee-Coe/CS690-FinalProject.git`
+     - git clone (https://github.com/Kalee-Coe/CS690-FinalProject.git)
 ***
 ### Testing 
 * CD into solution folder 
