@@ -8,6 +8,12 @@
 
 ### Testing 
 * CD into solution folder 
-- `cd ReadingCompanion`
+- `cd ClaraReadingProject`
 * Run the test command
 - `dotnet test`
+
+### Running
+* Navigate to the project directory
+- `cd ClaraReadingProject` CD into solution
+- `cd ReadingCompanion`
+- dotnet run
