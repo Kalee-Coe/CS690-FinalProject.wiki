@@ -58,4 +58,4 @@
 ### Notes
 - Codespaces includes .NET by default—no installation needed.
 - Local setup requires a .NET-compatible environment.
-- Project data files (e.g., `library.txt`, `toread.txt`) load automatically at runtime.
+- Project data files (e.g., `library.txt`, `toread.txt`, `finished.txt`, `goal.txt`) load automatically at runtime.
