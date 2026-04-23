@@ -1,5 +1,3 @@
-# Deployment Documentation
-
 ### Access the Project
 - Open the GitHub repository:  
   https://github.com/Kalee-Coe/CS690-FinalProject
