@@ -2,7 +2,10 @@
 * Reference [Deployment Documentation](https://github.com/Kalee-Coe/CS690-FinalProject/wiki/Deployment-Documentation) for instructions
 
 ### Project Description
-Clara’s Book Tracker is a simple console‑based application designed to help users manage their reading life. The system allows users to add books, view their library, update reading progress, mark books as finished, and review notes for completed titles. It provides an organized, menu‑driven interface that makes it easy to track what you’re reading, how far you’ve progressed, and what you want to remember from each book. The goal of the project is to offer a clean, beginner‑friendly tool that supports consistent reading habits and personal organization.
+Clara’s Book Tracker is a simple console-based application that helps you manage your reading.  
+
+You can add books, track your progress, mark books as finished, and store notes for future reference.  
+The application uses a menu-driven interface, making it easy to navigate and keep your reading organized.
 
 ### Main Menu Options
 1. Add a book to my library
