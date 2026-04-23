@@ -1,4 +1,4 @@
-Welcome to the CS690-MainProject wiki!
+Welcome to the CS690-FinalProject wiki!
 
 # Clara’s Reading Companion – Project Overview
 
