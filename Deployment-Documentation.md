@@ -1,34 +1,63 @@
-### Clone the repository in your local
-* Go to my project repository on GitHub: 
-     - git clone (https://github.com/Kalee-Coe/CS690-FinalProject.git)
+# Deployment Documentation
 
-### Launch the Codespace
-1. At the top of the repository page, click the green Code button.
+### Access the Project
+- Open the GitHub repository:  
+  https://github.com/Kalee-Coe/CS690-FinalProject
 
-2. Select the Codespaces tab.
+---
 
-3. Click “Create codespace on main”.
-- GitHub will automatically open a cloud‑based VS Code environment with everything preconfigured.
+### Run Using GitHub Codespaces (Recommended)
 
-### Run the Application 
-- Once the Codespace loads:
+1. Click the green **Code** button.
+2. Select the **Codespaces** tab.
+3. Click **Create codespace on main**.
 
-1. Open the terminal inside Codespaces (it opens automatically at the bottom).
+- A cloud-based VS Code environment will launch automatically.
+- No setup or installation is required.
 
-2. Run the project using:
-- dotnet run
-3. The console menu will appear, and you can interact with the program normally.
+---
+
+### Run the Application
+
+1. Open the terminal (bottom panel in Codespaces).
+
+2. Navigate to the application folder:
+   - `cd ClaraReadingProject/ReadingCompanion`
+
+3. Start the program:
+   - `dotnet run`
+
+- The console menu will appear and is ready for interaction.
 
 ***
-### Running
-* Navigate to the project directory
-    - `cd ClaraReadingProject` 
-* CD into solution
-    - `cd ReadingCompanion`
-    - dotnet run
+
+### Run Automated Tests
+
+1. Navigate to the solution root:
+   - `cd ClaraReadingProject`
+
+2. Execute the tests:
+   - `dotnet test`
+
+- This builds the solution and runs all unit tests.
+- You can also use the **Testing panel** in VS Code for a visual interface.
+
 ***
-### Testing 
-* CD into solution folder 
-     - `cd ClaraReadingProject`
-* Run the test command
-     - `dotnet test`
+
+### Optional: Run Locally
+
+1. Clone the repository:
+   - `git clone https://github.com/Kalee-Coe/CS690-FinalProject.git`
+
+2. Navigate to the application:
+   - `cd ClaraReadingProject/ReadingCompanion`
+
+3. Run the program:
+   - `dotnet run`
+
+***
+
+### Notes
+- Codespaces includes .NET by default—no installation needed.
+- Local setup requires a .NET-compatible environment.
+- Project data files (e.g., `library.txt`, `toread.txt`) load automatically at runtime.
