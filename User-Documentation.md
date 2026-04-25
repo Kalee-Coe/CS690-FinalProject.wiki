@@ -26,7 +26,7 @@ Add Book to library
 Add Book to a to-read list 
 - Saves a book you want to read in the future.
 
-- Helps you keep track of recommendations and upcoming reads.
+- Helps you keep track of recommendations and upcoming reads while preventing duplicates.
 
 Mark Book Completed
 - Moves a book from your library or to‑read list into the “Finished” list.
@@ -53,4 +53,4 @@ Set yearly reading goal
 - The app uses this goal to calculate your reading progress.
 
 Exit
-- Closes the application and displays a friendly goodbye message.
+- Closes the application and displays a friendly thank you message.
